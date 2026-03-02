@@ -43,3 +43,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# API Keys and Secrets - Never commit real credentials
+lib/constants/api_keys_local.dart
+.env
+.env.local
+*.key
+*.pem
+firebase_options_local.dart
+secrets/
