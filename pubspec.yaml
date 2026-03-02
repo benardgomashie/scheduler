@@ -38,6 +38,8 @@ dependencies:
   google_fonts: ^8.0.1
   firebase_core: ^4.4.0
   firebase_ai: ^3.7.0
+  cloud_firestore: ^6.1.2
+  http: ^1.1.0
 
 dev_dependencies:
   flutter_test:
